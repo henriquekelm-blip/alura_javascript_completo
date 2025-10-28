@@ -37,3 +37,5 @@ Cada arquivo e pasta representa uma aula ou exercício, organizados de forma pro
 ---
 
 ## 🚀 Finalizado.
+
+## Desenvolvido por Henrique Kelm
